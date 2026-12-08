@@ -1,0 +1,17 @@
+version: 0.6.1
+files:
+  - url: https://github.com/yicaoren/okaydoo-releases/releases/download/v0.6.1-update-files/Okaydoo-x64.20.zip
+    sha512: YmRzSpEqG588sW5OJqT3OBl0h6RU4MgSvnppkHtwPXbJaPPWwqSbb5zXPZNNXT5suEyOmgAmkyVkvU46hYfnkA==
+    size: 159574588
+  - url: https://github.com/yicaoren/okaydoo-releases/releases/download/v0.6.1-update-files/Okaydoo-arm64.20.zip
+    sha512: HtvC91xIZqKqCAwa/kzpYU6CrgXuudrL/fvG5NlsYb1b37Nel6PTWwOuYS27jgL1TRIA9tEIpyPPmKZ/YdbTGA==
+    size: 151599283
+  - url: https://github.com/yicaoren/okaydoo-releases/releases/download/v0.6.1/Okaydoo-x64.20.dmg
+    sha512: r9CgxEdiSlRhbyGXIgR7w0H9zuSIvhoo6sZl2ayYLVIPT5sELy7oWYK7sMSny8PeP4TOOx9dXnjQZyW0UDtYPQ==
+    size: 165857082
+  - url: https://github.com/yicaoren/okaydoo-releases/releases/download/v0.6.1/Okaydoo-arm64.20.dmg
+    sha512: ULzUdLFNtbhi/eFC1K1bBk0kYo9VWPsCNWhZrT8MeWxGTxo55MGd81N3yBBg4fI/oxRGA7Ob3ZZhDcItPnrZFQ==
+    size: 157855983
+path: https://github.com/yicaoren/okaydoo-releases/releases/download/v0.6.1-update-files/Okaydoo-x64.20.zip
+sha512: YmRzSpEqG588sW5OJqT3OBl0h6RU4MgSvnppkHtwPXbJaPPWwqSbb5zXPZNNXT5suEyOmgAmkyVkvU46hYfnkA==
+releaseDate: '2026-12-07T15:00:03.815Z'

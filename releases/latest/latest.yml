@@ -1,0 +1,8 @@
+version: 0.6.1
+files:
+  - url: https://github.com/yicaoren/okaydoo-releases/releases/download/v0.6.1-update-files/Okaydoo.Setup.20.exe
+    sha512: wa1y2vW4koexhHl0Q8Z33NbHSmHCfm1rKsHM0YPM1NRRXQvxg3a2vGbiaD7R24ZeAxSP6izluX1RHGzxYd++1g==
+    size: 130206659
+path: https://github.com/yicaoren/okaydoo-releases/releases/download/v0.6.1-update-files/Okaydoo.Setup.20.exe
+sha512: wa1y2vW4koexhHl0Q8Z33NbHSmHCfm1rKsHM0YPM1NRRXQvxg3a2vGbiaD7R24ZeAxSP6izluX1RHGzxYd++1g==
+releaseDate: '2026-12-07T11:35:08.234Z'
